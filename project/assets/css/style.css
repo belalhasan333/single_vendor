@@ -1,0 +1,54 @@
+/* Navbar style */
+#navbarNavAltMarkup {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  background: #f8f9fa;
+  padding: 10px;
+}
+
+#navbarNavAltMarkup a {
+  padding: 12px 18px;
+  text-decoration: none;
+  color: black;
+  font-size: 27px;
+  font-family: Arial, sans-serif;
+}
+
+/* footer setup */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+footer {
+  margin-top: auto;
+}
+/* Footer style */
+/* Footer link styling */
+#footer a {
+  text-decoration: none; 
+  color: white;          
+}
+
+#footer a:hover {
+  text-decoration: underline; 
+  color: #ddd;
+  cursor: pointer;               
+}
+/* cart section start */
+#cart {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px;
+}
+/* cart section end */
